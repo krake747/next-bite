@@ -191,8 +191,8 @@ importers:
         specifier: ^2.1.10
         version: 2.1.10(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/convex-db-collection':
-        specifier: 1.0.0-rc.1.5
-        version: 1.0.0-rc.1.5(convex@1.50.0(react@19.3.1))(typescript@7.0.2)
+        specifier: 1.0.0-rc.1.6
+        version: 1.0.0-rc.1.6(convex@1.50.0(react@19.3.1))(typescript@7.0.2)
       '@tanstack/db':
         specifier: 1.0.0-rc.1.5
         version: 1.0.0-rc.1.5(typescript@7.0.2)
@@ -2540,21 +2540,40 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@tanstack/convex-db-collection@1.0.0-rc.1.5':
-    resolution: {integrity: sha512-U8HLeObpgYDjZQHWn+q1CazumFggeumfHsGG527mngOQTimVov/vwpIImIS92w/uPdYN6UFWVdwYmnVOBXk1mg==}
+  '@tanstack/convex-db-collection@1.0.0-rc.1.6':
+    resolution: {integrity: sha512-jAkaoYp8bvGdWZxMzFG8QAds5zWMOjHJc77QRGQcPXw3oz6o/ZFZi+Uoke/2FzPfc6fJM3I/ZBNzcMkc9Tx3wA==}
     peerDependencies:
       convex: ^1.47.0
       typescript: '>=4.7'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
 
   '@tanstack/db-ivm@1.0.0-rc.1.3':
     resolution: {integrity: sha512-4LhRE/6nypOURscUzRyjqffaANVBK8TDv/011cLz79NMxNpZuNgjzwV3s9Z+Rb1d4je+ooRBfPt8hPmGp6dPMw==}
     peerDependencies:
       typescript: '>=4.7'
 
+  '@tanstack/db-ivm@1.0.0-rc.1.4':
+    resolution: {integrity: sha512-PXBT6DEf2/kzjK98EDvazqpNHdd6/j8Li9IJ44iEB8gSMfldKX+IjhqvrwHiU2Inc+Q8o9ZJVxu4FTT23cbY0g==}
+    peerDependencies:
+      typescript: '>=4.7'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
   '@tanstack/db@1.0.0-rc.1.5':
     resolution: {integrity: sha512-Cpbrc7e1ZcM5j+l/hltVB4IuA6P2i1Py7WRqUsbb0Whof/eylpEfJzx0wgw/2PiOF+s3wJlIXArmghe/zjZR/g==}
     peerDependencies:
       typescript: '>=4.7'
+
+  '@tanstack/db@1.0.0-rc.1.6':
+    resolution: {integrity: sha512-2cA5+/+AKBJmyt3nsVipp+BBPBtxJD5fh3sAwBUlgo0c4k7ZvHf8IP/DPLnx4/mHGNjFS39gKrrfVARnFIF+cw==}
+    peerDependencies:
+      typescript: '>=4.7'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
 
   '@tanstack/history@1.162.5':
     resolution: {integrity: sha512-w1+YvwmTkwt5n8yUqEH3IWZ9DsmorCZW/EQ3KYHnqEgIkOZpH54NvW6/Epq3Dzb8H0ifIeYX8PExvrNLIH5FIA==}
@@ -5327,10 +5346,12 @@ packages:
   yuku-core@0.19.0:
     resolution: {integrity: sha512-kYK9e1XdfirNhkipzW0wmMcSWcVF/CWnuugodfVYRCUwvoBefweL9HzB96OiKEhsx78V5WbUxbJqlizMX869Qg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.19.0:
     resolution: {integrity: sha512-XrBh9ZiQK5mJVRxZBAvD6LwRyAYrK3MFtH3+onyuxFL5hFD44EC3QOmIC1FjTj6H2MMwq46/NAI+NZxLZPZgxg==}
     engines: {node: '>=14.18.0'}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zod-validation-error@4.0.2:
     resolution: {integrity: sha512-Q6/nZLe6jxuU80qb/4uJ4t5v2VEZ44lzQjPDhYJNztRQ4wyWc6VF3D3Kb/fAuPetZQnhS3hnajCf9CsWesghLQ==}
@@ -7019,12 +7040,13 @@ snapshots:
       tailwindcss: 4.3.5
       vite: '@voidzero-dev/vite-plus-core@1.6.0(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(typescript@7.0.2)(yaml@2.9.1)'
 
-  '@tanstack/convex-db-collection@1.0.0-rc.1.5(convex@1.50.0(react@19.3.1))(typescript@7.0.2)':
+  '@tanstack/convex-db-collection@1.0.0-rc.1.6(convex@1.50.0(react@19.3.1))(typescript@7.0.2)':
     dependencies:
       '@standard-schema/spec': 1.1.0
-      '@tanstack/db': 1.0.0-rc.1.5(typescript@7.0.2)
-      '@tanstack/offline-transactions': 1.2.1(@tanstack/db@1.0.0-rc.1.5(typescript@7.0.2))
+      '@tanstack/db': 1.0.0-rc.1.6(typescript@7.0.2)
+      '@tanstack/offline-transactions': 1.2.1(@tanstack/db@1.0.0-rc.1.6(typescript@7.0.2))
       convex: 1.50.0(react@19.3.1)
+    optionalDependencies:
       typescript: 7.0.2
     transitivePeerDependencies:
       - '@react-native-community/netinfo'
@@ -7035,6 +7057,12 @@ snapshots:
       fractional-indexing: 3.4.0
       typescript: 7.0.2
 
+  '@tanstack/db-ivm@1.0.0-rc.1.4(typescript@7.0.2)':
+    dependencies:
+      fractional-indexing: 3.4.0
+    optionalDependencies:
+      typescript: 7.0.2
+
   '@tanstack/db@1.0.0-rc.1.5(typescript@7.0.2)':
     dependencies:
       '@standard-schema/spec': 1.1.0
@@ -7042,11 +7070,19 @@ snapshots:
       '@tanstack/pacer-lite': 0.3.0
       typescript: 7.0.2
 
+  '@tanstack/db@1.0.0-rc.1.6(typescript@7.0.2)':
+    dependencies:
+      '@standard-schema/spec': 1.1.0
+      '@tanstack/db-ivm': 1.0.0-rc.1.4(typescript@7.0.2)
+      '@tanstack/pacer-lite': 0.3.0
+    optionalDependencies:
+      typescript: 7.0.2
+
   '@tanstack/history@1.162.5': {}
 
-  '@tanstack/offline-transactions@1.2.1(@tanstack/db@1.0.0-rc.1.5(typescript@7.0.2))':
+  '@tanstack/offline-transactions@1.2.1(@tanstack/db@1.0.0-rc.1.6(typescript@7.0.2))':
     dependencies:
-      '@tanstack/db': 1.0.0-rc.1.5(typescript@7.0.2)
+      '@tanstack/db': 1.0.0-rc.1.6(typescript@7.0.2)
 
   '@tanstack/pacer-lite@0.3.0': {}
 
